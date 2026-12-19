@@ -1,6 +1,6 @@
 # Hi, I'm Silas 👋
 
-I'm a Systems Analysis and Development student from Salvador, Brazil, focused on becoming a **Junior Software Developer**.
+I'm a Systems Analysis and Development student from Natal, Brazil, focused on becoming a **Junior Software Developer**.
 
 ## About me
 
